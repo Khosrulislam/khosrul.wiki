@@ -1,0 +1,10 @@
+Kushtia is a district in the Khulna administrative division of western Bangladesh. Kushtia is the second largest municipality in Bangladesh and the eleventh largest city in the country. Kushtia has existed as a separate district since the partition of India.[5] Prior to that, Kushtia was name of a subdivision of Nadia district.
+During the Partition of India in 1947, three sub-divisions of Nadia district i.e. Kushtia, Chuadanga and Meherpur were made into a new district of Kushtia in the then East Pakistan. 
+Kushtia District has an area of 1608.80 square kilometres and is bounded by Rajshahi, Natore, Pabna districts to the North, by Chuadanga, Jhenaidah districts to the South, by Rajbari District to the East, and by West Bengal and Meherpur District to the West.
+Ganges, Gôŗai-Modhumoti, Mathabhanga, Kaligônga, and Kumar are the main rivers flowing through the district. The average high temperature is 37.8 °C and the average low is 9.2 °C. Annual rainfall averages 1,467 millimetres.
+Kushtia district is divided into 6 upazilas, 7 police stations, 5 municipalities, 67 union councils, 710 mauzas and 979 villages.[18] The Total Population is 4,18,312.
+The Shilaidaha Rabindra Kuthibari is an ancestral mansion of the erstwhile Tagore Zamindari.The Kuthibari, located at Shilaidaha in Kumarkhali Upazila of the Kushtia district, is only 20 km from Kushtia town. Rabindaranath Tagore lived here for part of his life, and wrote many memorable poems there. The Kuthibari is now a museum, and is cared for by the Archaeological Department of Bangladesh.
+
+The shrine of Lalon Fakir, the founder of the Baul order, is located in Cheouria, about 2 km east of the Kushtia railway station. The famous Tiler Khaja Factory is just beside the Milpara Rail Gate in Kushtia Town.[21]
+I hope you all will visit Kushtia.
+Thank you for giving me your time.
